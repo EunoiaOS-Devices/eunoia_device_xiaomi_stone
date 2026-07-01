@@ -8,13 +8,18 @@
 $(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 
-# Inherit some common Lineage stuff.
-$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+# Inherit some common EunoiaOS stuff.
+$(call inherit-product, vendor/os/config/common_full_phone.mk)
 
 # Inherit from stone device
 $(call inherit-product, device/xiaomi/stone/device.mk)
 
-PRODUCT_NAME := lineage_stone
+
+# EunoiaOS stuff configuration
+EUNOIA_MAINTAINER := Kristoforusapm
+PRODUCT_PACKAGES += EunoiaMaintainerDream2lte
+
+PRODUCT_NAME := eunoia_stone
 PRODUCT_DEVICE := stone
 PRODUCT_MANUFACTURER := Xiaomi
 PRODUCT_BRAND := Xiaomi
